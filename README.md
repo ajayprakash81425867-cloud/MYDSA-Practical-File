@@ -18,4 +18,4 @@ This repository demonstrates my understanding of algorithmic logic, time complex
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/DSA-Assignment-1.git
+   git clone https://github.com/ajayprakash81425867-cloud/DSA-Assignment-1.git
